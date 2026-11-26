@@ -9,8 +9,10 @@ app.use(cors());
 app.use(express.json());
 
 const appEnabled = () => {
-  const value = String(process.env.APP_ENABLED ?? "true").trim().toLowerCase();
-  return ["1", "true", "yes", "si", "on", "activo"].includes(value);
+  const value = String(process.env.APP_ENABLED ?? "true")
+    .trim()
+    .toLowerCase();
+  return ["1", "false", "yes", "si", "on", "activo"].includes(value);
 };
 
 const status = (req, res) => {
