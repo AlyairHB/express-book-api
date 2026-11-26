@@ -12,7 +12,7 @@ const appEnabled = () => {
   const value = String(process.env.APP_ENABLED ?? "true")
     .trim()
     .toLowerCase();
-  return ["1", "false", "yes", "si", "on", "activo"].includes(value);
+  return ["1", "true", "yes", "si", "on", "activo"].includes(value);
 };
 
 const status = (req, res) => {
