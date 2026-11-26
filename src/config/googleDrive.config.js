@@ -1,5 +1,4 @@
 const { google } = require("googleapis");
-require("dotenv").config();
 
 const oAuth2Client = new google.auth.OAuth2(
   process.env.GOOGLE_CLIENT_ID,
